@@ -66,3 +66,13 @@ The app reads its settings from environment variables:
 - No Kubernetes or Terraform files (Tasks 5 and 6)
 
 You write these yourself. Never commit passwords, tokens or a real `.env` file.
+
+
+
+## Team workflow
+- [PR 1](https://github.com/Ashw-in2006/notes-app/pull/1): added the About page, its test and a PR template.
+- [PR 2](https://github.com/Ashw-in2006/notes-app/pull/2): changed the home heading for teams.
+- [PR 3](https://github.com/Ashw-in2006/notes-app/pull/3): changed the heading for students and resolved the conflict.
+- [PR 4](https://github.com/Ashw-in2006/notes-app/pull/4): added the contributing guide.
+
+PR 2 and PR 3 changed the same heading line in `app.py`. I combined them into "Workora notes app for students: team edition" because both details are useful.
